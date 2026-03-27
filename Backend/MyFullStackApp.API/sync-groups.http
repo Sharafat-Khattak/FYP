@@ -1,0 +1,6 @@
+### Sync Project-Group Relationships
+POST http://localhost:5128/api/group/sync-project-relationships
+Content-Type: application/json
+Authorization: Bearer {{$dotenv JWT_TOKEN}}
+
+###

@@ -1,0 +1,48 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+.vs/
+.vscode/
+*.DotSettings.user
+
+# Entity Framework
+Migrations/
+
+# Frontend
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+*.local
+
+# IDE
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Database
+*.mdf
+*.ldf
+*.ndf
